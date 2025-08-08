@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AestheticSkin Laser Clinic</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #333;
+    }
+    header {
+      background-color: #f5f5f5;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #888;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .highlight {
+      background-color: #fff9f2;
+      padding: 30px;
+      border-radius: 10px;
+      border: 1px solid #eee;
+    }
+    h2 {
+      color: #d1916b;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      background-color: #f5f5f5;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+    .contact {
+      font-size: 1.1em;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AestheticSkin Laser Clinic</h1>
+    <p>Advanced Skincare Solutions | Hartenbos & Mossel Bay</p>
+  </header>
+
+  <div class="section highlight">
+    <h2>🔥 SPECIAL OFFER: Micro-Needling 🔥</h2>
+    <p><strong>Full Face/Neck + 🍊 Vitamin C / Hyaluronic Booster Facial</strong></p>
+    <p><strong>Only R750 per session!</strong></p>
+    <p>Experience this amazing treatment today:</p>
+    <ul>
+      <li>✨ Collagen Induction Therapy</li>
+      <li>✨ Anti-Aging – reduces fine lines & wrinkles</li>
+      <li>✨ Breaks up pigmentation, sunspots & broken capillaries</li>
+      <li>✨ Glowing skin in 7–14 days after your first treatment</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Contact & Booking</h2>
+    <p class="contact">
+      📲 <strong>072 602 2149</strong><br />
+      🌊 <strong>Hartenbos / Mossel Bay</strong><br />
+      Booking by appointment only
+    </p>
+  </div>
+
+  <footer>
+    &copy; 2025 AestheticSkin Laser Clinic. All rights reserved.
+  </footer>
+</body>
+</html>
+
